@@ -17,33 +17,35 @@ I have contributed to projects across crypto trading, exchange growth, Web3 comm
 
 ## Experience
 
+Closed partnership deals with 12 trading communities for crypto trading projects.
+
 **Business Development — Blocktropolis**  
 *April 2025 – Present*  
-Business development focused on partnership opportunities, project relationships, and Web3 growth services.
+Helped Blocktropolis build partnerships with over 30 NFT projects, providing its Discord bot product and website modifications.
 
 **BD Partner — YUBIT**  
 *September 2026 – December 2026*  
-Partner outreach and business development focused on connecting the platform with trading communities and potential ecosystem partners.
+Reached out to over 15 trading communities on Discord and Telegram, secured partnerships with 7 of them, and helped generate about $400K in trading volume.
 
 **BD Partner — Sai.fun**  
 *September 2026 – Present*  
-Partnership development and community-focused growth initiatives for a crypto trading product.
+Secured the trust of 5 trading communities and contributed to the platform reaching $500M in trading volume.
 
-**Community Acquisition Engagement — OKX**  
-Community prospecting and acquisition focused on identifying global trading communities and building relationships with community operators.
+**OKX — Builders Program and Community Acquisition Engagement**  
+Part of the OKX Builders program and an active meme and futures trader on OKX, with over $400K in trading volume generated.
 
 **Content Writer — Xora Finance**  
 *June 2026*  
-Content support for a Web3/crypto project.
+Created content for Xora Finance that helped it reach a much larger audience.
 
 **Part-time Business Development Manager — Builders.io**  
 *December 2025 – April 2026*  
-Business development and relationship-building support.
+Helped design graphics for Builders.io, grew its community to over 5,000 users, and promoted its products to freelancers and tech workers outside Web3.
 
 ## Campaign Experience
 
 **MEXC Campaign**  
-Contributed to campaign activity associated with more than **$2 million in trading volume**. This is campaign experience, not a claim of direct employment at MEXC.
+The campaign was associated with more than **$2 million in trading volume**, and I personally brought in about **$250K**. This is campaign experience, not a claim of direct employment at MEXC.
 
 ## How I Work
 
