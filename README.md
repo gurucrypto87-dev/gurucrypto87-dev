@@ -22,7 +22,7 @@ I have contributed to projects across crypto trading, exchange growth, Web3 comm
 Business development focused on partnership opportunities, project relationships, and Web3 growth services.
 
 **BD Partner — YUBIT**  
-*September 2026 – Present*  
+*September 2026 – December 2026*  
 Partner outreach and business development focused on connecting the platform with trading communities and potential ecosystem partners.
 
 **BD Partner — Sai.fun**  
