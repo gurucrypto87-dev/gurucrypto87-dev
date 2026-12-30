@@ -49,6 +49,8 @@ Contributed to campaign activity associated with more than **$2 million in tradi
 
 I value clear communication, relevant partnerships, consistent follow-up, and measurable outcomes. I prefer understanding what a project or community actually needs before proposing a collaboration.
 
+For case studies, BD playbooks, and selected project write-ups, see [web3-bd-portfolio](https://github.com/gurucrypto87-dev/web3-bd-portfolio).
+
 ## Connect
 
 - **X:** [@Ox_Cryptoguru](https://x.com/Ox_Cryptoguru)
